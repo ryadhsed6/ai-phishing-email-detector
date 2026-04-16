@@ -1,0 +1,12 @@
+Subject: Urgent Security Notice
+
+Dear Customer,
+
+We detected unusual activity on your bank account. To avoid account suspension, verify your account immediately by clicking the link below and confirming your login details.
+
+http://security-check-example.com
+
+Failure to act today may result in restricted access.
+
+Regards,
+Security Team
